@@ -1,0 +1,101 @@
+2026-12-19 00:46:46,583 INFO extract student=2026201163 date=2026-11-01 page=1 items=20 status=200
+2026-12-19 00:46:48,663 INFO extract student=2026201163 date=2026-11-01 page=2 items=20 status=200
+2026-12-19 00:46:50,731 INFO extract student=2026201163 date=2026-11-01 page=3 items=20 status=200
+2026-12-19 00:46:52,757 INFO extract student=2026201163 date=2026-11-01 page=4 items=20 status=200
+2026-12-19 00:46:54,803 INFO extract student=2026201163 date=2026-11-01 page=5 items=20 status=200
+2026-12-19 00:46:56,849 INFO extract student=2026201163 date=2026-11-01 page=6 items=20 status=200
+2026-12-19 00:46:58,911 WARNING student=2026201163 date=2026-11-01 page=7 status=503 retry=1 wait=1.49s
+2026-12-19 00:47:02,457 INFO extract student=2026201163 date=2026-11-01 page=7 items=20 status=200
+2026-12-19 00:47:04,504 INFO extract student=2026201163 date=2026-11-01 page=8 items=4 status=200
+2026-12-19 00:47:04,789 INFO transform date=2026-11-01 silver_rows=144 gold_rows=6
+2026-12-19 00:47:04,824 INFO load date=2026-11-01 gold_db_rows=6 operation=upsert
+2026-12-19 00:47:06,900 INFO extract student=2026201163 date=2026-11-02 page=1 items=20 status=200
+2026-12-19 00:47:08,947 INFO extract student=2026201163 date=2026-11-02 page=2 items=20 status=200
+2026-12-19 00:47:10,992 WARNING student=2026201163 date=2026-11-02 page=3 status=503 retry=1 wait=1.19s
+2026-12-19 00:47:14,259 INFO extract student=2026201163 date=2026-11-02 page=3 items=20 status=200
+2026-12-19 00:47:16,315 WARNING student=2026201163 date=2026-11-02 page=4 status=503 retry=1 wait=1.08s
+2026-12-19 00:47:19,446 INFO extract student=2026201163 date=2026-11-02 page=4 items=20 status=200
+2026-12-19 00:47:21,493 INFO extract student=2026201163 date=2026-11-02 page=5 items=20 status=200
+2026-12-19 00:47:23,540 INFO extract student=2026201163 date=2026-11-02 page=6 items=20 status=200
+2026-12-19 00:47:25,587 INFO extract student=2026201163 date=2026-11-02 page=7 items=20 status=200
+2026-12-19 00:47:27,651 INFO extract student=2026201163 date=2026-11-02 page=8 items=4 status=200
+2026-12-19 00:47:27,794 INFO transform date=2026-11-02 silver_rows=144 gold_rows=6
+2026-12-19 00:47:27,820 INFO load date=2026-11-02 gold_db_rows=12 operation=upsert
+2026-12-19 00:47:29,879 WARNING student=2026201163 date=2026-11-03 page=1 status=429 retry=1 wait=2.00s
+2026-12-19 00:47:33,940 INFO extract student=2026201163 date=2026-11-03 page=1 items=20 status=200
+2026-12-19 00:47:35,985 WARNING student=2026201163 date=2026-11-03 page=2 status=503 retry=1 wait=1.40s
+2026-12-19 00:47:39,446 WARNING student=2026201163 date=2026-11-03 page=2 status=503 retry=2 wait=2.06s
+2026-12-19 00:47:43,525 INFO extract student=2026201163 date=2026-11-03 page=2 items=20 status=200
+2026-12-19 00:47:45,593 INFO extract student=2026201163 date=2026-11-03 page=3 items=20 status=200
+2026-12-19 00:47:47,651 INFO extract student=2026201163 date=2026-11-03 page=4 items=20 status=200
+2026-12-19 00:47:49,698 INFO extract student=2026201163 date=2026-11-03 page=5 items=20 status=200
+2026-12-19 00:47:51,745 INFO extract student=2026201163 date=2026-11-03 page=6 items=20 status=200
+2026-12-19 00:47:53,776 INFO extract student=2026201163 date=2026-11-03 page=7 items=20 status=200
+2026-12-19 00:47:55,822 INFO extract student=2026201163 date=2026-11-03 page=8 items=4 status=200
+2026-12-19 00:47:55,911 INFO transform date=2026-11-03 silver_rows=144 gold_rows=6
+2026-12-19 00:47:55,928 INFO load date=2026-11-03 gold_db_rows=18 operation=upsert
+2026-12-19 00:47:57,967 WARNING student=2026201163 date=2026-11-04 page=1 status=503 retry=1 wait=1.01s
+2026-12-19 00:48:01,030 INFO extract student=2026201163 date=2026-11-04 page=1 items=20 status=200
+2026-12-19 00:48:03,076 WARNING student=2026201163 date=2026-11-04 page=2 status=503 retry=1 wait=1.52s
+2026-12-19 00:48:06,638 INFO extract student=2026201163 date=2026-11-04 page=2 items=20 status=200
+2026-12-19 00:48:08,705 INFO extract student=2026201163 date=2026-11-04 page=3 items=20 status=200
+2026-12-19 00:48:10,747 INFO extract student=2026201163 date=2026-11-04 page=4 items=20 status=200
+2026-12-19 00:48:12,795 INFO extract student=2026201163 date=2026-11-04 page=5 items=20 status=200
+2026-12-19 00:48:14,858 INFO extract student=2026201163 date=2026-11-04 page=6 items=20 status=200
+2026-12-19 00:48:16,905 INFO extract student=2026201163 date=2026-11-04 page=7 items=20 status=200
+2026-12-19 00:48:18,951 INFO extract student=2026201163 date=2026-11-04 page=8 items=4 status=200
+2026-12-19 00:48:19,026 INFO transform date=2026-11-04 silver_rows=144 gold_rows=6
+2026-12-19 00:48:19,042 INFO load date=2026-11-04 gold_db_rows=24 operation=upsert
+2026-12-19 00:48:21,098 INFO extract student=2026201163 date=2026-11-05 page=1 items=20 status=200
+2026-12-19 00:48:23,145 INFO extract student=2026201163 date=2026-11-05 page=2 items=20 status=200
+2026-12-19 00:48:25,190 WARNING student=2026201163 date=2026-11-05 page=3 status=503 retry=1 wait=1.13s
+2026-12-19 00:48:28,384 WARNING student=2026201163 date=2026-11-05 page=3 status=503 retry=2 wait=2.47s
+2026-12-19 00:48:32,900 INFO extract student=2026201163 date=2026-11-05 page=3 items=20 status=200
+2026-12-19 00:48:34,942 INFO extract student=2026201163 date=2026-11-05 page=4 items=20 status=200
+2026-12-19 00:48:36,989 INFO extract student=2026201163 date=2026-11-05 page=5 items=20 status=200
+2026-12-19 00:48:39,036 INFO extract student=2026201163 date=2026-11-05 page=6 items=20 status=200
+2026-12-19 00:48:41,097 WARNING student=2026201163 date=2026-11-05 page=7 status=429 retry=1 wait=2.00s
+2026-12-19 00:48:45,143 INFO extract student=2026201163 date=2026-11-05 page=7 items=20 status=200
+2026-12-19 00:48:47,189 INFO extract student=2026201163 date=2026-11-05 page=8 items=4 status=200
+2026-12-19 00:48:47,264 INFO transform date=2026-11-05 silver_rows=144 gold_rows=6
+2026-12-19 00:48:47,279 INFO load date=2026-11-05 gold_db_rows=30 operation=upsert
+2026-12-19 00:48:49,303 INFO extract student=2026201163 date=2026-11-06 page=1 items=20 status=200
+2026-12-19 00:48:51,350 INFO extract student=2026201163 date=2026-11-06 page=2 items=20 status=200
+2026-12-19 00:48:53,400 INFO extract student=2026201163 date=2026-11-06 page=3 items=20 status=200
+2026-12-19 00:48:55,459 INFO extract student=2026201163 date=2026-11-06 page=4 items=20 status=200
+2026-12-19 00:48:57,506 INFO extract student=2026201163 date=2026-11-06 page=5 items=20 status=200
+2026-12-19 00:48:59,552 WARNING student=2026201163 date=2026-11-06 page=6 status=503 retry=1 wait=1.97s
+2026-12-19 00:49:03,594 WARNING student=2026201163 date=2026-11-06 page=6 status=503 retry=2 wait=2.40s
+2026-12-19 00:49:08,040 INFO extract student=2026201163 date=2026-11-06 page=6 items=20 status=200
+2026-12-19 00:49:10,086 INFO extract student=2026201163 date=2026-11-06 page=7 items=20 status=200
+2026-12-19 00:49:12,149 INFO extract student=2026201163 date=2026-11-06 page=8 items=4 status=200
+2026-12-19 00:49:12,223 INFO transform date=2026-11-06 silver_rows=144 gold_rows=6
+2026-12-19 00:49:12,239 INFO load date=2026-11-06 gold_db_rows=36 operation=upsert
+2026-12-19 00:49:14,263 INFO extract student=2026201163 date=2026-11-07 page=1 items=20 status=200
+2026-12-19 00:49:16,341 WARNING student=2026201163 date=2026-11-07 page=2 status=503 retry=1 wait=1.57s
+2026-12-19 00:49:19,952 WARNING student=2026201163 date=2026-11-07 page=2 status=429 retry=2 wait=2.00s
+2026-12-19 00:49:23,997 INFO extract student=2026201163 date=2026-11-07 page=2 items=20 status=200
+2026-12-19 00:49:26,047 INFO extract student=2026201163 date=2026-11-07 page=3 items=20 status=200
+2026-12-19 00:49:28,123 INFO extract student=2026201163 date=2026-11-07 page=4 items=20 status=200
+2026-12-19 00:49:30,187 INFO extract student=2026201163 date=2026-11-07 page=5 items=20 status=200
+2026-12-19 00:49:32,251 INFO extract student=2026201163 date=2026-11-07 page=6 items=20 status=200
+2026-12-19 00:49:34,298 INFO extract student=2026201163 date=2026-11-07 page=7 items=20 status=200
+2026-12-19 00:49:36,358 WARNING student=2026201163 date=2026-11-07 page=8 status=503 retry=1 wait=1.83s
+2026-12-19 00:49:40,238 INFO extract student=2026201163 date=2026-11-07 page=8 items=4 status=200
+2026-12-19 00:49:40,311 INFO transform date=2026-11-07 silver_rows=144 gold_rows=6
+2026-12-19 00:49:40,328 INFO load date=2026-11-07 gold_db_rows=42 operation=upsert
+2026-12-19 00:49:40,328 INFO SUMMARY student=2026201163 requests=72 status_429=3 status_503=13 retry_attempts=16 longest_wait=13.12
+2026-12-19 00:49:58,442 INFO extract student=2026201163 date=2026-11-03 page=1 items=20 status=200
+2026-12-19 00:50:00,487 WARNING student=2026201163 date=2026-11-03 page=2 status=503 retry=1 wait=2.00s
+2026-12-19 00:50:04,532 INFO extract student=2026201163 date=2026-11-03 page=2 items=20 status=200
+2026-12-19 00:50:06,596 INFO extract student=2026201163 date=2026-11-03 page=3 items=20 status=200
+2026-12-19 00:50:08,659 INFO extract student=2026201163 date=2026-11-03 page=4 items=20 status=200
+2026-12-19 00:50:10,704 WARNING student=2026201163 date=2026-11-03 page=5 status=503 retry=1 wait=1.68s
+2026-12-19 00:50:14,450 INFO extract student=2026201163 date=2026-11-03 page=5 items=20 status=200
+2026-12-19 00:50:16,478 WARNING student=2026201163 date=2026-11-03 page=6 status=503 retry=1 wait=1.53s
+2026-12-19 00:50:20,073 INFO extract student=2026201163 date=2026-11-03 page=6 items=20 status=200
+2026-12-19 00:50:22,104 INFO extract student=2026201163 date=2026-11-03 page=7 items=20 status=200
+2026-12-19 00:50:24,150 INFO extract student=2026201163 date=2026-11-03 page=8 items=4 status=200
+2026-12-19 00:50:24,212 INFO transform date=2026-11-03 silver_rows=144 gold_rows=6
+2026-12-19 00:50:24,218 INFO load date=2026-11-03 gold_db_rows=42 operation=upsert
+2026-12-19 00:50:24,218 INFO SUMMARY student=2026201163 requests=11 status_429=0 status_503=3 retry_attempts=3 longest_wait=2.00
