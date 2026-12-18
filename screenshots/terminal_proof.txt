@@ -1,0 +1,7 @@
+﻿whoami: desktop-50j3pqq\sql
+date: 2026-12-19 00:55:08 +04:00
+student_id: M2026201163 / 2026201163
+city: Şəki
+sensor_count: 6
+idempotent_count_before: 42
+idempotent_count_after: 42
